@@ -1,10 +1,6 @@
 name: Build LCSign AutoSource Dylib
 
 on:
-  push:
-    paths:
-      - 'lcsign-autosource/**'
-      - '.github/workflows/lcsign-autosource.yml'
   workflow_dispatch:
 
 permissions:
