@@ -2,8 +2,6 @@ name: Build iKiraPlus V8 Framework Edition
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
 
 jobs:
   build:
