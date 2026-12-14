@@ -1,10 +1,6 @@
 name: Build LCSign CertLoader Dylib
 
 on:
-  push:
-    paths:
-      - 'lcsign-certloader/**'
-      - '.github/workflows/build-lcsign-certloader.yml'
   workflow_dispatch:
 
 permissions:
