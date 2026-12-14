@@ -1,10 +1,7 @@
 name: Build ESign Filename Fix
 on:
-  push:
-    paths:
-      - 'ESignFilenameFix/**'
-      - '.github/workflows/esign-filename-fix.yml'
   workflow_dispatch:
+
 permissions:
   contents: read
 jobs:
